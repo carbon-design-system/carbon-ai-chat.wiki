@@ -1,0 +1,1 @@
+The Carbon AI Chat library follows a bi-weekly release schedule. A `minor` release will be published every other week, with `patch` releases for hotfixes as needed.
