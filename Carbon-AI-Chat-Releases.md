@@ -32,21 +32,3 @@ Refer to the [Publishing Release docs](https://github.com/carbon-design-system/c
 | Beta     | Warren| Ethan     |
 | Gamma    | David   | Warren |
 | Delta    | Ethan    | Anna      |
-
-## Rotation forecast
-
-| Code freeze  | Team  |
-|--------------|-------|
-| Oct 20, 2025 | Gamma |
-| Nov 3, 2025  | Delta |
-| Nov 17, 2025 | Alpha |
-| Dec 1, 2025  | Beta  |
-| Dec 15, 2025 | Gamma |
-| Dec 29, 2025 | Delta |
-| Jan 12, 2026 | Alpha |
-| Jan 26, 2026 | Beta  |
-| Feb 9, 2026  | Gamma |
-| Feb 23, 2026 | Delta |
-| Mar 9, 2026  | Alpha |
-| Mar 23, 2026 | Beta  |
-
