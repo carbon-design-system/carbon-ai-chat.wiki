@@ -15,12 +15,12 @@ The Carbon AI Chat library follows a bi-weekly release schedule. A `minor` relea
 
 ## Previous releases
 
-| Code freeze  | Release date | Version | Status     |
-|--------------|--------------|---------|------------|
-| Oct 20, 2025 | Oct 27, 2025 | 1.1.0   | Released   |
-| Nov 3, 2025  | Nov 10, 2025 | 1.2.0   | Released   |
-| Nov 17, 2025 | Nov 24, 2025 | 1.3.0   | Released   |
-| Dec 8, 2025  | Dec 15, 2025 | 1.4.0   | Released   |
+| Code freeze  | Release date | Version | Status   |
+|--------------|--------------|---------|----------|
+| Dec 8, 2025  | Dec 15, 2025 | 1.4.0   | Released |
+| Nov 17, 2025 | Nov 24, 2025 | 1.3.0   | Released |
+| Nov 3, 2025  | Nov 10, 2025 | 1.2.0   | Released |
+| Oct 20, 2025 | Oct 27, 2025 | 1.1.0   | Released |
 
 ## Rotation
 
