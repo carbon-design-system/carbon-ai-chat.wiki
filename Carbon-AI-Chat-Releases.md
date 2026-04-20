@@ -4,7 +4,6 @@ The Carbon AI Chat library follows a bi-weekly release schedule. A `minor` relea
 
 | Code freeze  | Release date | Version | Status     |
 |--------------|--------------|---------|------------|
-| Apr 13, 2026 | Apr 20, 2026 | 1.11.0  | Unreleased |
 | Apr 27, 2026 | May 4, 2026  | 1.12.0  | Unreleased |
 | May 11, 2026 | May 18, 2026 | 1.13.0  | Unreleased |
 | May 25, 2026 | Jun 1, 2026  | 1.14.0  | Unreleased |
@@ -19,6 +18,7 @@ The Carbon AI Chat library follows a bi-weekly release schedule. A `minor` relea
 
 | Code freeze  | Release date | Version | Status   |
 |--------------|--------------|---------|----------|
+| Apr 13, 2026 | Apr 20, 2026 | 1.11.0  | Released |
 | Mar 31, 2026 | Apr 6, 2026  | 1.10.0  | Released |
 | Mar 16, 2026 | Mar 23, 2026 | 1.9.0   | Released |
 | Mar 3, 2026  | Mar 9, 2026  | 1.8.0   | Released |
