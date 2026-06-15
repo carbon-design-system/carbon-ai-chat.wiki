@@ -39,13 +39,5 @@ The Carbon AI Chat library follows a bi-weekly release schedule. A `minor` relea
 | Nov 3, 2025  | Nov 10, 2025 | 1.2.0   | Released |
 | Oct 20, 2025 | Oct 27, 2025 | 1.1.0   | Released |
 
-## Rotation
 
 Refer to the [Publishing Release docs](https://github.com/carbon-design-system/carbon-ai-chat/blob/main/docs/publishing-releases.md#process) for guides on how to perform each release process.
-
-| Codename | Lead     | Co-lead   |
-| :------- | :------- | :-------- |
-| Alpha    | Anna     | David    |
-| Beta     | Warren| Ethan     |
-| Gamma    | David   | Warren |
-| Delta    | Ethan    | Anna      |
