@@ -15,7 +15,6 @@ The Carbon AI Chat library follows a bi-weekly release schedule. A `minor` relea
 | Nov 9, 2026  | Nov 16, 2026 | 1.26.0  | Unreleased | David           |
 | Nov 23, 2026 | Nov 30, 2026 | 1.27.0  | Unreleased | Warren          |
 | Dec 7, 2026  | Dec 14, 2026 | 1.28.0  | Unreleased | Alex            |
-| Dec 21, 2026 | Dec 28, 2026 | 1.29.0  | Unreleased | Ethan           |
 
 ## Previous releases
 
