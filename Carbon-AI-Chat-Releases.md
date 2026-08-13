@@ -4,16 +4,15 @@ The Carbon AI Chat library follows a bi-weekly release schedule. A `minor` relea
 
 | Code freeze  | Release date | Version | Status     | Release Manager |
 |--------------|--------------|---------|------------|-----------------|
-| Aug 3, 2026  | Aug 10, 2026 | 1.19.0  | Unreleased | Warren          |
-| Aug 17, 2026 | Aug 24, 2026 | 1.20.0  | Unreleased | David            |
-| Aug 31, 2026 | Sep 7, 2026  | 1.21.0  | Unreleased | Ethan           |
-| Sep 14, 2026 | Sep 21, 2026 | 1.22.0  | Unreleased | Alex           |
-| Sep 28, 2026 | Oct 5, 2026  | 1.23.0  | Unreleased | Warren          |
-| Oct 12, 2026 | Oct 19, 2026 | 1.24.0  | Unreleased | Alex            |
-| Oct 26, 2026 | Nov 2, 2026  | 1.25.0  | Unreleased | Ethan           |
-| Nov 9, 2026  | Nov 16, 2026 | 1.26.0  | Unreleased | David           |
-| Nov 23, 2026 | Nov 30, 2026 | 1.27.0  | Unreleased | Warren          |
-| Dec 7, 2026  | Dec 14, 2026 | 1.28.0  | Unreleased | Alex            |
+| Aug 3, 2026  | Aug 24, 2026 | 1.19.0  | Unreleased | Warren          |
+| Aug 31, 2026 | Sep 7, 2026  | 1.20.0  | Unreleased | Ethan           |
+| Sep 14, 2026 | Sep 21, 2026 | 1.21.0  | Unreleased | Alex           |
+| Sep 28, 2026 | Oct 5, 2026  | 1.22.0  | Unreleased | Warren          |
+| Oct 12, 2026 | Oct 19, 2026 | 1.23.0  | Unreleased | Alex            |
+| Oct 26, 2026 | Nov 2, 2026  | 1.24.0  | Unreleased | Ethan           |
+| Nov 9, 2026  | Nov 16, 2026 | 1.25.0  | Unreleased | David           |
+| Nov 23, 2026 | Nov 30, 2026 | 1.26.0  | Unreleased | Warren          |
+| Dec 7, 2026  | Dec 14, 2026 | 1.27.0  | Unreleased | Alex            |
 
 ## Previous releases
 
